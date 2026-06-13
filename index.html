@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake — Nokia 3310</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <div class="speaker"></div>
+
+    <div class="brand">NOKIA</div>
+
+    <div class="screen-frame">
+      <div class="screen">
+        <div class="status-bar">
+          <span id="signal">▮▮▮</span>
+          <span id="title">SNAKE</span>
+          <span id="battery">▮▮▮</span>
+        </div>
+        <canvas id="game" width="84" height="48"></canvas>
+        <div class="hud">
+          <span>SCORE</span>
+          <span id="score">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="keypad">
+      <div class="nav">
+        <button class="key soft" data-key="ArrowUp" id="btn-select">OK</button>
+        <div class="nav-row">
+          <button class="key" data-key="ArrowLeft">◄</button>
+          <button class="key" data-key="ArrowDown">▼</button>
+          <button class="key" data-key="ArrowRight">►</button>
+        </div>
+        <button class="key" data-key="ArrowUp">▲</button>
+      </div>
+
+      <div class="numpad">
+        <button class="key num">1</button>
+        <button class="key num">2<small>abc</small></button>
+        <button class="key num">3<small>def</small></button>
+        <button class="key num">4<small>ghi</small></button>
+        <button class="key num">5<small>jkl</small></button>
+        <button class="key num">6<small>mno</small></button>
+        <button class="key num">7<small>pqrs</small></button>
+        <button class="key num">8<small>tuv</small></button>
+        <button class="key num">9<small>wxyz</small></button>
+        <button class="key num">*</button>
+        <button class="key num">0</button>
+        <button class="key num">#</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="hint">Valdymas: rodyklių klavišai arba ekrane esantys mygtukai. Tarpas / OK — pradėti/pauzė.</p>
+
+  <script src="snake.js"></script>
+</body>
+</html>
