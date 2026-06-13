@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+  background: radial-gradient(circle at 50% 30%, #2b3a55, #0d1320 70%);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #cdd6e4;
+}
+
+/* ---- Telefono korpusas ---- */
+.phone {
+  width: 260px;
+  padding: 18px 18px 26px;
+  border-radius: 40px 40px 55px 55px;
+  background: linear-gradient(160deg, #4a5568, #1f2530);
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.15),
+    inset 0 -6px 14px rgba(0, 0, 0, 0.5),
+    0 18px 40px rgba(0, 0, 0, 0.55);
+  border: 2px solid #11151d;
+}
+
+.speaker {
+  width: 60px;
+  height: 7px;
+  margin: 0 auto 10px;
+  border-radius: 6px;
+  background: #11151d;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.brand {
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 4px;
+  font-size: 15px;
+  color: #e9eef7;
+  margin-bottom: 10px;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6);
+}
+
+/* ---- Ekranas ---- */
+.screen-frame {
+  padding: 10px;
+  border-radius: 10px;
+  background: #15181c;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.screen {
+  background: #9bbc0f;
+  border-radius: 4px;
+  padding: 6px;
+  color: #1b2606;
+  font-family: "Courier New", monospace;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.status-bar,
+.hud {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.status-bar {
+  margin-bottom: 4px;
+}
+
+.hud {
+  margin-top: 4px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #9bbc0f;
+  border: 1px solid #5a700a;
+}
+
+/* ---- Klaviatūra ---- */
+.keypad {
+  margin-top: 18px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.nav-row {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.key {
+  border: none;
+  cursor: pointer;
+  color: #e9eef7;
+  background: linear-gradient(160deg, #3a4252, #20262f);
+  box-shadow: 0 2px 0 #11151d, inset 0 1px 1px rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 8px 12px;
+  transition: transform 0.05s, box-shadow 0.05s;
+  user-select: none;
+}
+
+.key:active {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 #11151d, inset 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.key.soft {
+  background: linear-gradient(160deg, #5a6b4a, #2f3a26);
+  font-weight: 700;
+}
+
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.key.num {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 700;
+  padding: 6px 0;
+}
+
+.key.num small {
+  font-size: 7px;
+  font-weight: 400;
+  opacity: 0.7;
+  letter-spacing: 1px;
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.65;
+  max-width: 320px;
+  text-align: center;
+  line-height: 1.5;
+}
